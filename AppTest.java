@@ -1,7 +1,7 @@
 // AppTest.java
 public class AppTest {
     public static void main(String[] args) {
-        int a = 10, b = 20, sum = a + b;
+        int a = 10, b = 21, sum = a + b;
         System.out.println("Sum = " + sum);
         if (sum == 30) {
             System.out.println("Test passed.");
